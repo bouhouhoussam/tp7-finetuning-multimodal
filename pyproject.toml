@@ -1,0 +1,40 @@
+[project]
+name = "tp7-finetuning-multimodal"
+version = "0.1.0"
+description = "TP7 : fine-tuning multimodal (QLoRA) de Qwen2.5-VL-3B pour extraire des factures en JSON"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch==2.15.0",
+    "torchvision",
+    "transformers==5.27.1",
+    "trl==1.20.0",
+    "peft==0.22.0",
+    "datasets==5.2.0",
+    "accelerate==1.16.0",
+    "bitsandbytes",
+    "kernels==0.19.1",
+    "pillow",
+    "pandas",
+    "matplotlib",
+    "ipykernel",
+    "ipywidgets",
+    "nbconvert",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "tp7_multimodal"
+
+# PyTorch avec CUDA (et non la version CPU de PyPI)
+[[tool.uv.index]]
+name = "pytorch-cu132"
+url = "https://download.pytorch.org/whl/cu132"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu132" }
+torchvision = { index = "pytorch-cu132" }

@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+.ipynb_checkpoints/
+
+# Dataset du prof (48 Mo, a decompresser dans data/)
+data/factures/
+
+# Fine-tuning : fichiers trop lourds
+checkpoints/
