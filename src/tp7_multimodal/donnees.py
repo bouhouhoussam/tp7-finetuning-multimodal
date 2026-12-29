@@ -15,6 +15,7 @@ MODELE = "Qwen/Qwen2.5-VL-3B-Instruct"
 PARTITIONS = ["train", "validation", "test"]
 SEED = 42
 
+# Prompt du prof, repris mot pour mot pour que les résultats soient comparables
 SYSTEM_PROMPT = """
 Tu es un assistant spécialisé dans l'extraction de données
 structurées à partir d'images de factures.
@@ -32,7 +33,7 @@ Règles obligatoires :
 
 L'objet JSON doit contenir les clés suivantes dans cet ordre :
 numero, date, date_echeance, mode_paiement, devise,
-fournisseur, client, lignes, total_ht, taux_tva,
+fournisseur, client, lignes(lignes(designation,quantite,prix_unitaire_ht,montant_ht)), total_ht, taux_tva,
 montant_tva, total_ttc.
 
 Les objets fournisseur et client contiennent :

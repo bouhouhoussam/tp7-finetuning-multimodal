@@ -7,7 +7,7 @@ Cours « IA Générative Multi-Modale et Agentique », Pr. Mohamed Youssfi, ENSE
 ## Progression
 
 - [x] Étape 1 : environnement, GPU, exploration et préparation du dataset (notebook 01)
-- [ ] Étape 2 : métriques et évaluation du modèle de base (notebook 02)
+- [x] Étape 2 : métriques et évaluation du modèle de base (notebook 02)
 - [ ] Étape 3 : fine-tuning QLoRA avec SFTTrainer et courbes d'apprentissage (notebook 03)
 - [ ] Étape 4 : évaluation après fine-tuning, comparaison, rechargement de l'adaptateur (notebook 04)
 - [ ] Étape 5 : tests sur de nouvelles factures et analyse des erreurs (notebook 05)
@@ -22,7 +22,9 @@ tp7-finetuning-multimodal/
 ├── notebooks/              un notebook exécuté par étape
 ├── resultats/              prédictions, scores, adaptateur LoRA
 └── src/tp7_multimodal/     code commun aux notebooks
-    └── donnees.py          chargement, prompt, format image + prompt + completion
+    ├── donnees.py          chargement, prompt, format image + prompt + completion
+    ├── modele.py           modèle en 4 bits, processeur, prédiction par lots
+    └── metriques.py        lecture du JSON, normalisation, scores, liste des erreurs
 ```
 
 ## Installation (Windows, GPU NVIDIA)
@@ -51,4 +53,23 @@ Dans VS Code, ouvrir un notebook et choisir le kernel `.venv`.
 
 ## Choix technique : QLoRA
 
-Le GPU utilisé (RTX 3060 Laptop) a 6 Go de VRAM. Les poids du modèle en 16 bits occupent environ 7 Go, donc ils ne tiennent pas. Le modèle de base sera chargé en 4 bits (NF4) et seuls les adaptateurs LoRA seront entraînés.
+Le GPU utilisé (RTX 3060 Laptop) a 6 Go de VRAM. Les poids du modèle en 16 bits occupent environ 7 Go, donc ils ne tiennent pas. Le modèle de langage est donc chargé en 4 bits (NF4), la partie vision reste en 16 bits, et seuls les adaptateurs LoRA seront entraînés. Une fois chargé, le modèle occupe 2,25 Go.
+
+## Résultats avant fine-tuning
+
+Mesurés sur les 30 factures de test, avec le prompt du prof (notebook 02).
+
+| Métrique | Modèle de base (%) |
+|---|---|
+| JSON strict | 0,00 |
+| Champs exacts | 98,63 |
+| Facture exacte | 66,67 |
+| Numéro exact | 100,00 |
+| TTC exact | 100,00 |
+| Lignes exactes | 73,33 |
+
+![Scores avant fine-tuning](docs/scores_base.png)
+
+- « JSON strict » vaut 0 % car toutes les réponses sont entourées de balises Markdown, malgré la consigne.
+- Les autres scores acceptent les écritures équivalentes (`06/08/2025` pour `2025-08-06`). Sans cette tolérance, aucune facture n'est exacte.
+- Sur 15 champs faux, 13 viennent d'une apostrophe ou des majuscules, et 2 sont de vraies erreurs de lecture.
