@@ -12,3 +12,6 @@ data/factures/
 
 # Fine-tuning : fichiers trop lourds
 checkpoints/
+
+# Inutile pour recharger l adaptateur
+training_args.bin

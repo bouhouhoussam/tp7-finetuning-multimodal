@@ -8,7 +8,7 @@ Cours « IA Générative Multi-Modale et Agentique », Pr. Mohamed Youssfi, ENSE
 
 - [x] Étape 1 : environnement, GPU, exploration et préparation du dataset (notebook 01)
 - [x] Étape 2 : métriques et évaluation du modèle de base (notebook 02)
-- [ ] Étape 3 : fine-tuning QLoRA avec SFTTrainer et courbes d'apprentissage (notebook 03)
+- [x] Étape 3 : fine-tuning QLoRA avec SFTTrainer et courbes d'apprentissage (notebook 03)
 - [ ] Étape 4 : évaluation après fine-tuning, comparaison, rechargement de l'adaptateur (notebook 04)
 - [ ] Étape 5 : tests sur de nouvelles factures et analyse des erreurs (notebook 05)
 - [ ] Étape 6 : compte rendu (fine-tuning, LoRA, QLoRA, quantification, distillation, IA agentique) et README final
@@ -73,3 +73,21 @@ Mesurés sur les 30 factures de test, avec le prompt du prof (notebook 02).
 - « JSON strict » vaut 0 % car toutes les réponses sont entourées de balises Markdown, malgré la consigne.
 - Les autres scores acceptent les écritures équivalentes (`06/08/2025` pour `2025-08-06`). Sans cette tolérance, aucune facture n'est exacte.
 - Sur 15 champs faux, 13 viennent d'une apostrophe ou des majuscules, et 2 sont de vraies erreurs de lecture.
+
+## Fine-tuning
+
+| Réglage | Valeur |
+|---|---|
+| Méthode | QLoRA : base en 4 bits gelée, LoRA `r=8`, `alpha=16`, dropout 0,05 |
+| Modules ciblés | `q_proj`, `v_proj` |
+| Paramètres entraînés | 1 843 200 sur 3,76 milliards (0,05 %) |
+| Époques / learning rate | 2 / 1e-4 |
+| Batch effectif | 4 (1 facture × 4 accumulations) |
+| Durée / pic de VRAM | environ 35 min / 4,9 Go |
+| Poids de l'adaptateur | 7,4 Mo |
+
+La validation loss passe de 0,0706 à 0,0020. Le meilleur checkpoint est le dernier (pas 120), sans signe de surapprentissage.
+
+![Courbes d'apprentissage](docs/courbes_loss.png)
+
+![Training loss, validation loss, learning rate et gradient norm](docs/historique.png)
