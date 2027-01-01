@@ -1,0 +1,9 @@
+,,JSON strict,Champs exacts,Facture exacte,Numéro exact,TTC exact,Lignes exactes
+Même mise en page,Base,0.0,94.7,25.0,100.0,100.0,50.0
+Même mise en page,Fine-tuné,100.0,95.9,25.0,100.0,100.0,50.0
+Autre mise en page,Base,0.0,86.9,25.0,100.0,100.0,75.0
+Autre mise en page,Fine-tuné,100.0,91.5,25.0,100.0,100.0,50.0
+Imitation de photo,Base,0.0,74.4,0.0,100.0,100.0,0.0
+Imitation de photo,Fine-tuné,100.0,83.7,0.0,100.0,100.0,0.0
+Ensemble,Base,0.0,85.3,16.7,100.0,100.0,41.7
+Ensemble,Fine-tuné,100.0,90.4,16.7,100.0,100.0,33.3

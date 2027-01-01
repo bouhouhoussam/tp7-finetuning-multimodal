@@ -107,3 +107,23 @@ def erreurs(predictions, tolerant=True):
                 valeurs = [d[k][1] if k in d else "(absent)" for d in (a, b)]
                 liste.append({"image": p["image"], "champ": ".".join(map(str, k)), "attendu": valeurs[0], "predit": valeurs[1]})
     return pd.DataFrame(liste, columns=["image", "champ", "attendu", "predit"])
+
+
+def verifier_calculs(predit, tolerance=0.02):
+    """Contrôle métier, sans connaître la bonne réponse : renvoie la liste des calculs qui ne tombent pas juste."""
+    if not isinstance(predit, dict):
+        return ["JSON illisible"]
+    p, alertes = normaliser(predit), []
+    try:
+        for i, l in enumerate(p["lignes"], 1):
+            if abs(l["quantite"] * l["prix_unitaire_ht"] - l["montant_ht"]) > tolerance:
+                alertes.append(f"ligne {i} : quantité x prix != montant")
+        if abs(sum(l["montant_ht"] for l in p["lignes"]) - p["total_ht"]) > tolerance:
+            alertes.append("somme des lignes != total HT")
+        if abs(p["total_ht"] * p["taux_tva"] / 100 - p["montant_tva"]) > tolerance:
+            alertes.append("total HT x taux != TVA")
+        if abs(p["total_ht"] + p["montant_tva"] - p["total_ttc"]) > tolerance:
+            alertes.append("HT + TVA != TTC")
+    except (KeyError, TypeError) as e:
+        alertes.append(f"champ absent ou de mauvais type : {e}")
+    return alertes

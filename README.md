@@ -10,7 +10,7 @@ Cours « IA Générative Multi-Modale et Agentique », Pr. Mohamed Youssfi, ENSE
 - [x] Étape 2 : métriques et évaluation du modèle de base (notebook 02)
 - [x] Étape 3 : fine-tuning QLoRA avec SFTTrainer et courbes d'apprentissage (notebook 03)
 - [x] Étape 4 : évaluation après fine-tuning, comparaison, rechargement de l'adaptateur (notebook 04)
-- [ ] Étape 5 : tests sur de nouvelles factures et analyse des erreurs (notebook 05)
+- [x] Étape 5 : tests sur de nouvelles factures et analyse des erreurs (notebook 05)
 - [ ] Étape 6 : compte rendu (fine-tuning, LoRA, QLoRA, quantification, distillation, IA agentique) et README final
 
 ## Structure
@@ -18,13 +18,15 @@ Cours « IA Générative Multi-Modale et Agentique », Pr. Mohamed Youssfi, ENSE
 ```
 tp7-finetuning-multimodal/
 ├── data/factures/          dataset du prof (non versionné, 48 Mo)
+├── data/nouvelles/         12 factures fictives créées pour l'étape 5
 ├── docs/                   graphiques et compte rendu
 ├── notebooks/              un notebook exécuté par étape
 ├── resultats/              prédictions, scores, adaptateur LoRA
 └── src/tp7_multimodal/     code commun aux notebooks
     ├── donnees.py          chargement, prompt, format image + prompt + completion
     ├── modele.py           modèle en 4 bits, processeur, prédiction par lots
-    └── metriques.py        lecture du JSON, normalisation, scores, liste des erreurs
+    ├── metriques.py        lecture du JSON, scores, liste des erreurs, contrôle des calculs
+    └── nouvelles_factures.py   création des 12 nouvelles factures
 ```
 
 ## Installation (Windows, GPU NVIDIA)
@@ -110,3 +112,23 @@ Si l'on exige le format demandé à la lettre (dates, nombres), les factures exa
 ![Comparaison avant et après](docs/comparaison.png)
 
 La seule erreur restante est un chiffre oublié : `138.5` au lieu de `1138.5`. Un contrôle « quantité × prix unitaire = montant » la détecterait.
+
+## Tests sur de nouvelles factures
+
+12 factures fictives jamais vues, 4 par groupe (notebook 05). Les scores ne comptent pas la différence entre `'` et `’`.
+
+![Exemples de nouvelles factures](docs/nouvelles_factures.png)
+
+| Groupe | Champs exacts, base (%) | Champs exacts, fine-tuné (%) | Factures exactes, fine-tuné |
+|---|---|---|---|
+| Même mise en page | 98,3 | 99,4 | 3 sur 4 |
+| Autre mise en page | 87,6 | 92,2 | 1 sur 4 |
+| Imitation de photo | 76,9 | 85,5 | 0 sur 4 |
+| Ensemble | 87,6 | 92,4 | 4 sur 12 |
+
+- **Le format est acquis partout** : 12 réponses sur 12 sont du JSON pur, contre 0 pour le modèle de base.
+- **La lecture ne se généralise pas** : 4 factures exactes sur 12, avant comme après le fine-tuning.
+- **Erreurs principales** : chiffre des milliers oublié, fournisseur et client confondus, ville collée à l'adresse.
+- **Contrôle des calculs** : il signale 6 des 8 factures fausses, sans fausse alerte.
+- **Résolution doublée sans réentraîner** : pas de gain global.
+- **Piste prioritaire** : entraîner avec des mises en page plus variées et des images dégradées.

@@ -1,0 +1,626 @@
+[
+ {
+  "image": "../nouvelles/images/01_meme_modele.jpg",
+  "attendu": {
+   "numero": "FAC-2027-00901",
+   "date": "2027-01-04",
+   "date_echeance": "2027-02-03",
+   "mode_paiement": "Virement",
+   "devise": "MAD",
+   "fournisseur": {
+    "nom": "Bravila Équipement SARL",
+    "adresse": "18, rue du Phare",
+    "ville": "Essaouira"
+   },
+   "client": {
+    "nom": "Nordane Industrie SARL",
+    "adresse": "77, avenue de l’Atlas",
+    "ville": "Ifrane"
+   },
+   "lignes": [
+    {
+     "designation": "Pompe centrifuge",
+     "quantite": 2,
+     "prix_unitaire_ht": 4380.75,
+     "montant_ht": 8761.5
+    },
+    {
+     "designation": "Joint torique",
+     "quantite": 40,
+     "prix_unitaire_ht": 6.35,
+     "montant_ht": 254.0
+    },
+    {
+     "designation": "Filtre à huile",
+     "quantite": 12,
+     "prix_unitaire_ht": 84.9,
+     "montant_ht": 1018.8
+    }
+   ],
+   "total_ht": 10034.3,
+   "taux_tva": 20,
+   "montant_tva": 2006.86,
+   "total_ttc": 12041.16
+  },
+  "texte": "{\"numero\":\"FAC-2027-00901\",\"date\":\"2027-01-04\",\"date_echeance\":\"2027-02-03\",\"mode_paiement\":\"Virement\",\"devise\":\"MAD\",\"fournisseur\":{\"nom\":\"Bravila Équipement SARL\",\"adresse\":\"18, rue du Phare\",\"ville\":\"Essaouira\"},\"client\":{\"nom\":\"Nordane Industrie SARL\",\"adresse\":\"77, avenue de l'Atlas\",\"ville\":\"Ifrane\"},\"lignes\":[{\"designation\":\"Pompe centrifuge\",\"quantite\":2,\"prix_unitaire_ht\":4380.75,\"montant_ht\":8761.5},{\"designation\":\"Joint torique\",\"quantite\":40,\"prix_unitaire_ht\":6.35,\"montant_ht\":254.0},{\"designation\":\"Filtre à huile\",\"quantite\":12,\"prix_unitaire_ht\":84.9,\"montant_ht\":1018.8}],\"total_ht\":10034.3,\"taux_tva\":20,\"montant_tva\":2006.86,\"total_ttc\":12041.16}"
+ },
+ {
+  "image": "../nouvelles/images/02_meme_modele.jpg",
+  "attendu": {
+   "numero": "FAC-2027-00902",
+   "date": "2027-01-11",
+   "date_echeance": "2027-03-12",
+   "mode_paiement": "Chèque",
+   "devise": "MAD",
+   "fournisseur": {
+    "nom": "Ozelia Santé SARL",
+    "adresse": "203, boulevard du Port",
+    "ville": "Larache"
+   },
+   "client": {
+    "nom": "Clinique Tamina SARL",
+    "adresse": "9, rue des Pins",
+    "ville": "Settat"
+   },
+   "lignes": [
+    {
+     "designation": "Tensiomètre électronique",
+     "quantite": 6,
+     "prix_unitaire_ht": 689.0,
+     "montant_ht": 4134.0
+    },
+    {
+     "designation": "Gants nitrile, boîte de 100",
+     "quantite": 35,
+     "prix_unitaire_ht": 72.45,
+     "montant_ht": 2535.75
+    }
+   ],
+   "total_ht": 6669.75,
+   "taux_tva": 20,
+   "montant_tva": 1333.95,
+   "total_ttc": 8003.7
+  },
+  "texte": "{\"numero\":\"FAC-2027-00902\",\"date\":\"2027-01-11\",\"date_echeance\":\"2027-03-12\",\"mode_paiement\":\"Chèque\",\"devise\":\"MAD\",\"fournisseur\":{\"nom\":\"Ozelia Santé SARL\",\"adresse\":\"203, boulevard du Port\",\"ville\":\"Larache\"},\"client\":{\"nom\":\"Clinique Tamina SARL\",\"adresse\":\"9, rue des Pins\",\"ville\":\"Settat\"},\"lignes\":[{\"designation\":\"Tensionmètre électronique\",\"quantite\":6,\"prix_unitaire_ht\":689.0,\"montant_ht\":4134.0},{\"designation\":\"Gants nitrile, boîte de 100\",\"quantite\":35,\"prix_unitaire_ht\":72.45,\"montant_ht\":2535.75}],\"total_ht\":6669.75,\"taux_tva\":20,\"montant_tva\":1333.95,\"total_ttc\":8003.7}"
+ },
+ {
+  "image": "../nouvelles/images/03_meme_modele.jpg",
+  "attendu": {
+   "numero": "FAC-2027-00903",
+   "date": "2027-02-19",
+   "date_echeance": "2027-04-05",
+   "mode_paiement": "Espèces",
+   "devise": "MAD",
+   "fournisseur": {
+    "nom": "Mirleva Bureau SARL",
+    "adresse": "54, avenue des Dunes",
+    "ville": "Dakhla"
+   },
+   "client": {
+    "nom": "Sofrane Édition SARL",
+    "adresse": "131, rue de l’Oasis",
+    "ville": "Errachidia"
+   },
+   "lignes": [
+    {
+     "designation": "Fauteuil ergonomique",
+     "quantite": 11,
+     "prix_unitaire_ht": 1849.99,
+     "montant_ht": 20349.89
+    },
+    {
+     "designation": "Lampe d’architecte",
+     "quantite": 11,
+     "prix_unitaire_ht": 312.5,
+     "montant_ht": 3437.5
+    },
+    {
+     "designation": "Agrafeuse",
+     "quantite": 25,
+     "prix_unitaire_ht": 41.8,
+     "montant_ht": 1045.0
+    },
+    {
+     "designation": "Destructeur de documents",
+     "quantite": 1,
+     "prix_unitaire_ht": 2975.0,
+     "montant_ht": 2975.0
+    },
+    {
+     "designation": "Ramette A3",
+     "quantite": 30,
+     "prix_unitaire_ht": 96.25,
+     "montant_ht": 2887.5
+    }
+   ],
+   "total_ht": 30694.89,
+   "taux_tva": 20,
+   "montant_tva": 6138.98,
+   "total_ttc": 36833.87
+  },
+  "texte": "{\"numero\":\"FAC-2027-00903\",\"date\":\"2027-02-19\",\"date_echeance\":\"2027-04-05\",\"mode_paiement\":\"Espèces\",\"devise\":\"MAD\",\"fournisseur\":{\"nom\":\"Mirleva Bureau SARL\",\"adresse\":\"54, avenue des Dunes\",\"ville\":\"Dakhla\"},\"client\":{\"nom\":\"Sofrane Édition SARL\",\"adresse\":\"131, rue de l'Oasis\",\"ville\":\"Errachidia\"},\"lignes\":[{\"designation\":\"Fauteuil ergonomique\",\"quantite\":11,\"prix_unitaire_ht\":1849.99,\"montant_ht\":20349.89},{\"designation\":\"Lampe d'architecte\",\"quantite\":11,\"prix_unitaire_ht\":312.5,\"montant_ht\":3437.5},{\"designation\":\"Agrafeuse\",\"quantite\":25,\"prix_unitaire_ht\":41.8,\"montant_ht\":1045.0},{\"designation\":\"Destructeur de documents\",\"quantite\":1,\"prix_unitaire_ht\":2975.0,\"montant_ht\":2975.0},{\"designation\":\"Ramette A3\",\"quantite\":30,\"prix_unitaire_ht\":96.25,\"montant_ht\":2887.5}],\"total_ht\":30694.89,\"taux_tva\":20,\"montant_tva\":6138.98,\"total_ttc\":36833.87}"
+ },
+ {
+  "image": "../nouvelles/images/04_meme_modele.jpg",
+  "attendu": {
+   "numero": "FAC-2027-00904",
+   "date": "2027-03-30",
+   "date_echeance": "2027-05-29",
+   "mode_paiement": "Virement",
+   "devise": "MAD",
+   "fournisseur": {
+    "nom": "Kelmora Réseaux SARL",
+    "adresse": "300, rue de l’Horizon",
+    "ville": "Tiznit"
+   },
+   "client": {
+    "nom": "Halvira Transport SARL",
+    "adresse": "6, boulevard des Oliviers",
+    "ville": "Taza"
+   },
+   "lignes": [
+    {
+     "designation": "Commutateur 24 ports",
+     "quantite": 4,
+     "prix_unitaire_ht": 3120.6,
+     "montant_ht": 12482.4
+    },
+    {
+     "designation": "Point d’accès Wi-Fi",
+     "quantite": 14,
+     "prix_unitaire_ht": 1268.4,
+     "montant_ht": 17757.6
+    },
+    {
+     "designation": "Câble fibre 30 m",
+     "quantite": 22,
+     "prix_unitaire_ht": 187.15,
+     "montant_ht": 4117.3
+    },
+    {
+     "designation": "Baie de brassage",
+     "quantite": 1,
+     "prix_unitaire_ht": 7999.9,
+     "montant_ht": 7999.9
+    },
+    {
+     "designation": "Onduleur 1500 VA",
+     "quantite": 3,
+     "prix_unitaire_ht": 2410.0,
+     "montant_ht": 7230.0
+    },
+    {
+     "designation": "Module SFP",
+     "quantite": 16,
+     "prix_unitaire_ht": 334.05,
+     "montant_ht": 5344.8
+    },
+    {
+     "designation": "Panneau de brassage",
+     "quantite": 5,
+     "prix_unitaire_ht": 455.55,
+     "montant_ht": 2277.75
+    }
+   ],
+   "total_ht": 57209.75,
+   "taux_tva": 20,
+   "montant_tva": 11441.95,
+   "total_ttc": 68651.7
+  },
+  "texte": "{\"numero\":\"FAC-2027-00904\",\"date\":\"2027-03-30\",\"date_echeance\":\"2027-05-29\",\"mode_paiement\":\"Virement\",\"devise\":\"MAD\",\"fournisseur\":{\"nom\":\"Kelmora Réseaux SARL\",\"adresse\":\"300, rue de l'Horizon\",\"ville\":\"Tiznit\"},\"client\":{\"nom\":\"Halvira Transport SARL\",\"adresse\":\"6, boulevard des Oliviers\",\"ville\":\"Taza\"},\"lignes\":[{\"designation\":\"Commutateur 24 ports\",\"quantite\":4,\"prix_unitaire_ht\":3120.6,\"montant_ht\":12482.4},{\"designation\":\"Point d'accès Wi-Fi\",\"quantite\":14,\"prix_unitaire_ht\":1268.4,\"montant_ht\":17757.6},{\"designation\":\"Câble fibre 30 m\",\"quantite\":22,\"prix_unitaire_ht\":187.15,\"montant_ht\":4117.3},{\"designation\":\"Baie de brassage\",\"quantite\":1,\"prix_unitaire_ht\":7999.9,\"montant_ht\":7999.9},{\"designation\":\"Onduleur 1500 VA\",\"quantite\":3,\"prix_unitaire_ht\":2410.0,\"montant_ht\":7230.0},{\"designation\":\"Module SFP\",\"quantite\":16,\"prix_unitaire_ht\":334.05,\"montant_ht\":5344.8},{\"designation\":\"Panneau de brassage\",\"quantite\":5,\"prix_unitaire_ht\":455.55,\"montant_ht\":2277.75}],\"total_ht\":57209.75,\"taux_tva\":20,\"montant_tva\":11441.95,\"total_ttc\":68651.7}"
+ },
+ {
+  "image": "../nouvelles/images/05_autre_modele.jpg",
+  "attendu": {
+   "numero": "2027/0417",
+   "date": "2027-01-15",
+   "date_echeance": "2027-02-14",
+   "mode_paiement": "Carte bancaire",
+   "devise": "EUR",
+   "fournisseur": {
+    "nom": "Atelier Brumaire",
+    "adresse": "12, quai des Lanternes",
+    "ville": "Nantes"
+   },
+   "client": {
+    "nom": "Maison Solvane",
+    "adresse": "45, rue du Moulin",
+    "ville": "Angers"
+   },
+   "lignes": [
+    {
+     "designation": "Table en chêne",
+     "quantite": 1,
+     "prix_unitaire_ht": 1290.0,
+     "montant_ht": 1290.0
+    },
+    {
+     "designation": "Chaise pliante",
+     "quantite": 8,
+     "prix_unitaire_ht": 47.9,
+     "montant_ht": 383.2
+    },
+    {
+     "designation": "Nappe en lin",
+     "quantite": 3,
+     "prix_unitaire_ht": 64.5,
+     "montant_ht": 193.5
+    }
+   ],
+   "total_ht": 1866.7,
+   "taux_tva": 10,
+   "montant_tva": 186.67,
+   "total_ttc": 2053.37
+  },
+  "texte": "{\"numero\":\"2027/0417\",\"date\":\"2027-01-15\",\"date_echeance\":\"2027-02-14\",\"mode_paiement\":\"Carte bancaire\",\"devise\":\"EUR\",\"fournisseur\":{\"nom\":\"Atelier Brumaire\",\"adresse\":\"12, quai des Lanternes, Nantes\"},\"client\":{\"nom\":\"Maison Solvane\",\"adresse\":\"45, rue du Moulin, Angers\"},\"lignes\":[{\"designation\":\"Table en chêne\",\"quantite\":1,\"prix_unitaire_ht\":1290.0,\"montant_ht\":1290.0},{\"designation\":\"Chaise pliante\",\"quantite\":8,\"prix_unitaire_ht\":47.9,\"montant_ht\":383.2},{\"designation\":\"Nappe en lin\",\"quantite\":3,\"prix_unitaire_ht\":64.5,\"montant_ht\":193.5}],\"total_ht\":1866.7,\"taux_tva\":10,\"montant_tva\":186.67,\"total_ttc\":2053.37}"
+ },
+ {
+  "image": "../nouvelles/images/06_autre_modele.jpg",
+  "attendu": {
+   "numero": "2027/0418",
+   "date": "2027-02-02",
+   "date_echeance": "2027-03-04",
+   "mode_paiement": "Virement",
+   "devise": "EUR",
+   "fournisseur": {
+    "nom": "Studio Calvenne",
+    "adresse": "8, impasse des Tilleuls",
+    "ville": "Lille"
+   },
+   "client": {
+    "nom": "Éditions Morvane",
+    "adresse": "27, place du Marché",
+    "ville": "Reims"
+   },
+   "lignes": [
+    {
+     "designation": "Création de logo",
+     "quantite": 1,
+     "prix_unitaire_ht": 1450.0,
+     "montant_ht": 1450.0
+    },
+    {
+     "designation": "Affiche A2 couleur",
+     "quantite": 120,
+     "prix_unitaire_ht": 3.85,
+     "montant_ht": 462.0
+    },
+    {
+     "designation": "Carte de visite",
+     "quantite": 500,
+     "prix_unitaire_ht": 0.12,
+     "montant_ht": 60.0
+    },
+    {
+     "designation": "Bannière web",
+     "quantite": 6,
+     "prix_unitaire_ht": 210.0,
+     "montant_ht": 1260.0
+    }
+   ],
+   "total_ht": 3232.0,
+   "taux_tva": 20,
+   "montant_tva": 646.4,
+   "total_ttc": 3878.4
+  },
+  "texte": "{\"numero\":\"2027/0418\",\"date\":\"2027-02-02\",\"date_echeance\":\"2027-03-04\",\"mode_paiement\":\"Virement\",\"devise\":\"EUR\",\"fournisseur\":{\"nom\":\"Studio Calvenne\",\"adresse\":\"8, impasse des Tilleuls, Lille\"},\"client\":{\"nom\":\"Éditions Morvane\",\"adresse\":\"27, place du Marché, Reims\"},\"lignes\":[{\"designation\":\"Création de logo\",\"quantite\":1,\"prix_unitaire_ht\":1450.0,\"montant_ht\":1450.0},{\"designation\":\"Affiche A2 couleur\",\"quantite\":120,\"prix_unitaire_ht\":3.85,\"montant_ht\":462.0},{\"designation\":\"Carte de visite\",\"quantite\":500,\"prix_unitaire_ht\":0.12,\"montant_ht\":60.0},{\"designation\":\"Bannière web\",\"quantite\":6,\"prix_unitaire_ht\":210.0,\"montant_ht\":1260.0}],\"total_ht\":3232.0,\"taux_tva\":20,\"montant_tva\":646.4,\"total_ttc\":3878.4}"
+ },
+ {
+  "image": "../nouvelles/images/07_autre_modele.jpg",
+  "attendu": {
+   "numero": "KV-88213",
+   "date": "2027-04-08",
+   "date_echeance": "2027-05-08",
+   "mode_paiement": "Prélèvement",
+   "devise": "MAD",
+   "fournisseur": {
+    "nom": "Transvaro Fret",
+    "adresse": "Zone industrielle, lot 42",
+    "ville": "Kénitra"
+   },
+   "client": {
+    "nom": "Agro Selvina",
+    "adresse": "Route nationale 1, km 9",
+    "ville": "Larache"
+   },
+   "lignes": [
+    {
+     "designation": "Transport palettes",
+     "quantite": 26,
+     "prix_unitaire_ht": 215.0,
+     "montant_ht": 5590.0
+    },
+    {
+     "designation": "Location chariot",
+     "quantite": 3,
+     "prix_unitaire_ht": 840.5,
+     "montant_ht": 2521.5
+    },
+    {
+     "designation": "Frais de dossier",
+     "quantite": 1,
+     "prix_unitaire_ht": 150.0,
+     "montant_ht": 150.0
+    }
+   ],
+   "total_ht": 8261.5,
+   "taux_tva": 14,
+   "montant_tva": 1156.61,
+   "total_ttc": 9418.11
+  },
+  "texte": "{\"numero\":\"KV-88213\",\"date\":\"2027-04-08\",\"date_echeance\":\"2027-05-08\",\"mode_paiement\":\"Prélèvement\",\"devise\":\"MAD\",\"fournisseur\":{\"nom\":\"Transvaro Fret\",\"adresse\":\"Zone industrielle, lot 42 - Kénitra\"},\"client\":{\"nom\":\"Agro Selvina\",\"adresse\":\"Route nationale 1, km 9\",\"ville\":\"Larache\"},\"lignes\":[{\"designation\":\"Transport palettes\",\"quantite\":26,\"prix_unitaire_ht\":215.0,\"montant_ht\":5590.0},{\"designation\":\"Location chariot\",\"quantite\":3,\"prix_unitaire_ht\":840.5,\"montant_ht\":2521.5},{\"designation\":\"Frais de dossier\",\"quantite\":1,\"prix_unitaire_ht\":150.0,\"montant_ht\":150.0}],\"total_ht\":8261.5,\"taux_tva\":14,\"montant_tva\":1156.61,\"total_ttc\":9418.11}"
+ },
+ {
+  "image": "../nouvelles/images/08_autre_modele.jpg",
+  "attendu": {
+   "numero": "KV-88240",
+   "date": "2027-04-21",
+   "date_echeance": "2027-06-20",
+   "mode_paiement": "Chèque",
+   "devise": "MAD",
+   "fournisseur": {
+    "nom": "Hydro Maziral",
+    "adresse": "5, rue de la Source",
+    "ville": "Azrou"
+   },
+   "client": {
+    "nom": "Ferme Tilvane",
+    "adresse": "Douar Aït Selma",
+    "ville": "Khénifra"
+   },
+   "lignes": [
+    {
+     "designation": "Tuyau d’irrigation 50 m",
+     "quantite": 9,
+     "prix_unitaire_ht": 389.9,
+     "montant_ht": 3509.1
+    },
+    {
+     "designation": "Goutteur réglable",
+     "quantite": 400,
+     "prix_unitaire_ht": 2.15,
+     "montant_ht": 860.0
+    },
+    {
+     "designation": "Vanne manuelle",
+     "quantite": 18,
+     "prix_unitaire_ht": 58.75,
+     "montant_ht": 1057.5
+    },
+    {
+     "designation": "Programmateur",
+     "quantite": 2,
+     "prix_unitaire_ht": 1120.0,
+     "montant_ht": 2240.0
+    },
+    {
+     "designation": "Raccord rapide",
+     "quantite": 75,
+     "prix_unitaire_ht": 11.4,
+     "montant_ht": 855.0
+    }
+   ],
+   "total_ht": 8521.6,
+   "taux_tva": 7,
+   "montant_tva": 596.51,
+   "total_ttc": 9118.11
+  },
+  "texte": "{\"numero\":\"KV-88240\",\"date\":\"2027-04-21\",\"date_echeance\":\"2027-06-20\",\"mode_paiement\":\"Chèque\",\"devise\":\"MAD\",\"fournisseur\":{\"nom\":\"Hydro Maziral\",\"adresse\":\"5, rue de la Source - Azrou\"},\"client\":{\"nom\":\"Ferme Tilvane\",\"adresse\":\"Douar Aït Selma\",\"ville\":\"Khénifra\"},\"lignes\":[{\"designation\":\"Tuyau d’irrigation 50 m\",\"quantite\":9,\"prix_unitaire_ht\":389.9,\"montant_ht\":3509.1},{\"designation\":\"Goutteur réglable\",\"quantite\":400,\"prix_unitaire_ht\":2.15,\"montant_ht\":860.0},{\"designation\":\"Vanne manuelle\",\"quantite\":18,\"prix_unitaire_ht\":58.75,\"montant_ht\":1057.5},{\"designation\":\"Programmateur\",\"quantite\":2,\"prix_unitaire_ht\":1120.0,\"montant_ht\":2240.0},{\"designation\":\"Raccord rapide\",\"quantite\":75,\"prix_unitaire_ht\":11.4,\"montant_ht\":855.0}],\"total_ht\":8521.6,\"taux_tva\":7,\"montant_tva\":596.51,\"total_ttc\":9118.11}"
+ },
+ {
+  "image": "../nouvelles/images/09_photo.jpg",
+  "attendu": {
+   "numero": "FAC-2027-00901",
+   "date": "2027-01-04",
+   "date_echeance": "2027-02-03",
+   "mode_paiement": "Virement",
+   "devise": "MAD",
+   "fournisseur": {
+    "nom": "Bravila Équipement SARL",
+    "adresse": "18, rue du Phare",
+    "ville": "Essaouira"
+   },
+   "client": {
+    "nom": "Nordane Industrie SARL",
+    "adresse": "77, avenue de l’Atlas",
+    "ville": "Ifrane"
+   },
+   "lignes": [
+    {
+     "designation": "Pompe centrifuge",
+     "quantite": 2,
+     "prix_unitaire_ht": 4380.75,
+     "montant_ht": 8761.5
+    },
+    {
+     "designation": "Joint torique",
+     "quantite": 40,
+     "prix_unitaire_ht": 6.35,
+     "montant_ht": 254.0
+    },
+    {
+     "designation": "Filtre à huile",
+     "quantite": 12,
+     "prix_unitaire_ht": 84.9,
+     "montant_ht": 1018.8
+    }
+   ],
+   "total_ht": 10034.3,
+   "taux_tva": 20,
+   "montant_tva": 2006.86,
+   "total_ttc": 12041.16
+  },
+  "texte": "{\"numero\":\"FAC-2027-00901\",\"date\":\"2027-01-04\",\"date_echeance\":\"2027-02-03\",\"mode_paiement\":\"Virement\",\"devise\":\"MAD\",\"fournisseur\":{\"nom\":\"Bravila Équipement SARL\",\"adresse\":\"18, rue du Phare Essaouira\",\"ville\":\"\"},\"client\":{\"nom\":\"Nordane Industrie SARL\",\"adresse\":\"77, avenue de l’Atlas Ifrane\",\"ville\":\"\"},\"lignes\":[{\"designation\":\"Pompe centrifuge\",\"quantite\":2,\"prix_unitaire_ht\":4380.75,\"montant_ht\":8761.5},{\"designation\":\"Joint torique\",\"quantite\":40,\"prix_unitaire_ht\":6.35,\"montant_ht\":254.0},{\"designation\":\"Filtre à huile\",\"quantite\":12,\"prix_unitaire_ht\":84.9,\"montant_ht\":1018.8}],\"total_ht\":10034.3,\"taux_tva\":20,\"montant_tva\":2006.86,\"total_ttc\":12041.16}"
+ },
+ {
+  "image": "../nouvelles/images/10_photo.jpg",
+  "attendu": {
+   "numero": "FAC-2027-00904",
+   "date": "2027-03-30",
+   "date_echeance": "2027-05-29",
+   "mode_paiement": "Virement",
+   "devise": "MAD",
+   "fournisseur": {
+    "nom": "Kelmora Réseaux SARL",
+    "adresse": "300, rue de l’Horizon",
+    "ville": "Tiznit"
+   },
+   "client": {
+    "nom": "Halvira Transport SARL",
+    "adresse": "6, boulevard des Oliviers",
+    "ville": "Taza"
+   },
+   "lignes": [
+    {
+     "designation": "Commutateur 24 ports",
+     "quantite": 4,
+     "prix_unitaire_ht": 3120.6,
+     "montant_ht": 12482.4
+    },
+    {
+     "designation": "Point d’accès Wi-Fi",
+     "quantite": 14,
+     "prix_unitaire_ht": 1268.4,
+     "montant_ht": 17757.6
+    },
+    {
+     "designation": "Câble fibre 30 m",
+     "quantite": 22,
+     "prix_unitaire_ht": 187.15,
+     "montant_ht": 4117.3
+    },
+    {
+     "designation": "Baie de brassage",
+     "quantite": 1,
+     "prix_unitaire_ht": 7999.9,
+     "montant_ht": 7999.9
+    },
+    {
+     "designation": "Onduleur 1500 VA",
+     "quantite": 3,
+     "prix_unitaire_ht": 2410.0,
+     "montant_ht": 7230.0
+    },
+    {
+     "designation": "Module SFP",
+     "quantite": 16,
+     "prix_unitaire_ht": 334.05,
+     "montant_ht": 5344.8
+    },
+    {
+     "designation": "Panneau de brassage",
+     "quantite": 5,
+     "prix_unitaire_ht": 455.55,
+     "montant_ht": 2277.75
+    }
+   ],
+   "total_ht": 57209.75,
+   "taux_tva": 20,
+   "montant_tva": 11441.95,
+   "total_ttc": 68651.7
+  },
+  "texte": "{\"numero\":\"FAC-2027-00904\",\"date\":\"2027-03-30\",\"date_echeance\":\"2027-05-29\",\"mode_paiement\":\"Virement\",\"devise\":\"MAD\",\"fournisseur\":{\"nom\":\"Kelmora Réseaux SARL\",\"adresse\":\"300, rue de l’Horizon\",\"ville\":\"Tiznit\"},\"client\":{\"nom\":\"Halvira Transport SARL\",\"adresse\":\"6, boulevard des Oliviers\",\"ville\":\"Taza\"},\"lignes\":[{\"designation\":\"Commutateur 24 ports\",\"quantite\":4,\"prix_unitaire_ht\":120.6,\"montant_ht\":12482.4},{\"designation\":\"Point d'accès Wi-Fi\",\"quantite\":14,\"prix_unitaire_ht\":268.4,\"montant_ht\":17757.6},{\"designation\":\"Câble fibre 30 m\",\"quantite\":22,\"prix_unitaire_ht\":187.15,\"montant_ht\":4117.3},{\"designation\":\"Baie de brassage\",\"quantite\":1,\"prix_unitaire_ht\":999.9,\"montant_ht\":7999.9},{\"designation\":\"Onduleur 1500 VA\",\"quantite\":3,\"prix_unitaire_ht\":2410.0,\"montant_ht\":7230.0},{\"designation\":\"Module SFP\",\"quantite\":16,\"prix_unitaire_ht\":334.05,\"montant_ht\":5344.8},{\"designation\":\"Panneau de brassage\",\"quantite\":5,\"prix_unitaire_ht\":455.55,\"montant_ht\":2277.75}],\"total_ht\":57209.75,\"taux_tva\":20,\"montant_tva\":11441.95,\"total_ttc\":68651.7}"
+ },
+ {
+  "image": "../nouvelles/images/11_photo.jpg",
+  "attendu": {
+   "numero": "2027/0417",
+   "date": "2027-01-15",
+   "date_echeance": "2027-02-14",
+   "mode_paiement": "Carte bancaire",
+   "devise": "EUR",
+   "fournisseur": {
+    "nom": "Atelier Brumaire",
+    "adresse": "12, quai des Lanternes",
+    "ville": "Nantes"
+   },
+   "client": {
+    "nom": "Maison Solvane",
+    "adresse": "45, rue du Moulin",
+    "ville": "Angers"
+   },
+   "lignes": [
+    {
+     "designation": "Table en chêne",
+     "quantite": 1,
+     "prix_unitaire_ht": 1290.0,
+     "montant_ht": 1290.0
+    },
+    {
+     "designation": "Chaise pliante",
+     "quantite": 8,
+     "prix_unitaire_ht": 47.9,
+     "montant_ht": 383.2
+    },
+    {
+     "designation": "Nappe en lin",
+     "quantite": 3,
+     "prix_unitaire_ht": 64.5,
+     "montant_ht": 193.5
+    }
+   ],
+   "total_ht": 1866.7,
+   "taux_tva": 10,
+   "montant_tva": 186.67,
+   "total_ttc": 2053.37
+  },
+  "texte": "{\"numero\":\"2027/0417\",\"date\":\"2027-01-15\",\"date_echeance\":\"2027-02-14\",\"mode_paiement\":\"Carte bancaire\",\"devise\":\"EUR\",\"fournisseur\":{\"nom\":\"Atelier Brumaire\",\"adresse\":\"12, quai des Lanternes\",\"ville\":\"Nantes\"},\"client\":{\"nom\":\"Maison Solvane\",\"adresse\":\"45, rue du Moulin\",\"ville\":\"Angers\"},\"lignes\":[{\"designation\":\"Table en chêne\",\"quantite\":1,\"prix_unitaire_ht\":290.0,\"montant_ht\":290.0},{\"designation\":\"Chaise pliante\",\"quantite\":8,\"prix_unitaire_ht\":47.9,\"montant_ht\":383.2},{\"designation\":\"Nappe en lin\",\"quantite\":3,\"prix_unitaire_ht\":64.5,\"montant_ht\":193.5}],\"total_ht\":866.7,\"taux_tva\":10,\"montant_tva\":186.67,\"total_ttc\":2053.37}"
+ },
+ {
+  "image": "../nouvelles/images/12_photo.jpg",
+  "attendu": {
+   "numero": "KV-88240",
+   "date": "2027-04-21",
+   "date_echeance": "2027-06-20",
+   "mode_paiement": "Chèque",
+   "devise": "MAD",
+   "fournisseur": {
+    "nom": "Hydro Maziral",
+    "adresse": "5, rue de la Source",
+    "ville": "Azrou"
+   },
+   "client": {
+    "nom": "Ferme Tilvane",
+    "adresse": "Douar Aït Selma",
+    "ville": "Khénifra"
+   },
+   "lignes": [
+    {
+     "designation": "Tuyau d’irrigation 50 m",
+     "quantite": 9,
+     "prix_unitaire_ht": 389.9,
+     "montant_ht": 3509.1
+    },
+    {
+     "designation": "Goutteur réglable",
+     "quantite": 400,
+     "prix_unitaire_ht": 2.15,
+     "montant_ht": 860.0
+    },
+    {
+     "designation": "Vanne manuelle",
+     "quantite": 18,
+     "prix_unitaire_ht": 58.75,
+     "montant_ht": 1057.5
+    },
+    {
+     "designation": "Programmateur",
+     "quantite": 2,
+     "prix_unitaire_ht": 1120.0,
+     "montant_ht": 2240.0
+    },
+    {
+     "designation": "Raccord rapide",
+     "quantite": 75,
+     "prix_unitaire_ht": 11.4,
+     "montant_ht": 855.0
+    }
+   ],
+   "total_ht": 8521.6,
+   "taux_tva": 7,
+   "montant_tva": 596.51,
+   "total_ttc": 9118.11
+  },
+  "texte": "{\"numero\":\"KV-88240\",\"date\":\"2027-04-21\",\"date_echeance\":\"2027-06-20\",\"mode_paiement\":\"Chèque\",\"devise\":\"MAD\",\"fournisseur\":{\"nom\":\"Ferme Tilvane\",\"adresse\":\"Douar Aït Selma\",\"ville\":\"Khénifra\"},\"client\":null,\"lignes\":[{\"designation\":\"Tuyau d'irrigation 50 m\",\"quantite\":9,\"prix_unitaire_ht\":389.9,\"montant_ht\":3509.1},{\"designation\":\"Goutteur réglable\",\"quantite\":400,\"prix_unitaire_ht\":2.15,\"montant_ht\":860.0},{\"designation\":\"Vanne manuelle\",\"quantite\":18,\"prix_unitaire_ht\":58.75,\"montant_ht\":1057.5},{\"designation\":\"Programmateur\",\"quantite\":2,\"prix_unitaire_ht\":1120.0,\"montant_ht\":2240.0},{\"designation\":\"Raccord rapide\",\"quantite\":75,\"prix_unitaire_ht\":11.4,\"montant_ht\":855.0}],\"total_ht\":8521.6,\"taux_tva\":7,\"montant_tva\":596.51,\"total_ttc\":9118.11}"
+ }
+]

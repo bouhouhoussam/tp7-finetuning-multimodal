@@ -1,0 +1,9 @@
+,,JSON strict,Champs exacts,Facture exacte,Numéro exact,TTC exact,Lignes exactes
+Même mise en page,768 tokens,100.0,99.4,75.0,100.0,100.0,100.0
+Même mise en page,1536 tokens,100.0,98.9,75.0,100.0,100.0,75.0
+Autre mise en page,768 tokens,100.0,92.2,25.0,100.0,100.0,75.0
+Autre mise en page,1536 tokens,100.0,89.8,0.0,100.0,100.0,100.0
+Imitation de photo,768 tokens,100.0,85.5,0.0,100.0,100.0,0.0
+Imitation de photo,1536 tokens,100.0,86.9,0.0,100.0,100.0,50.0
+Ensemble,768 tokens,100.0,92.4,33.3,100.0,100.0,58.3
+Ensemble,1536 tokens,100.0,91.9,25.0,100.0,100.0,75.0
