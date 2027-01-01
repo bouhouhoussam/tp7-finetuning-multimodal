@@ -4,6 +4,20 @@ Adaptation du modèle vision-langage `Qwen/Qwen2.5-VL-3B-Instruct` par **QLoRA**
 
 Cours « IA Générative Multi-Modale et Agentique », Pr. Mohamed Youssfi, ENSET Mohammedia.
 
+**Résultat** : factures entièrement exactes de 66,7 % à **96,7 %**, et JSON pur de 0 % à **100 %** sur les 30 factures de test. Sur 12 factures d'un autre type, le format reste parfait, mais 4 seulement sont exactes.
+
+📄 **[Compte rendu complet](docs/compte_rendu.md)**
+
+## Livrables
+
+| Livrable demandé | Où le trouver |
+|---|---|
+| Notebooks exécutés et commentés | [01 dataset](notebooks/01_environnement_et_dataset.ipynb), [02 modèle de base](notebooks/02_evaluation_modele_de_base.ipynb), [03 fine-tuning](notebooks/03_finetuning_qlora.ipynb), [04 comparaison](notebooks/04_evaluation_et_comparaison.ipynb), [05 nouvelles factures](notebooks/05_nouvelles_factures_et_erreurs.ipynb) |
+| Graphiques de l'entraînement | [courbes de loss](docs/courbes_loss.png), [tableau de bord](docs/historique.png) |
+| Tableau avant / après | [comparaison.csv](resultats/comparaison.csv) |
+| Prédictions sur de nouvelles factures | [nouvelles_finetune.json](resultats/nouvelles_finetune.json) |
+| Compte rendu | [compte_rendu.md](docs/compte_rendu.md) |
+
 ## Progression
 
 - [x] Étape 1 : environnement, GPU, exploration et préparation du dataset (notebook 01)
@@ -11,7 +25,7 @@ Cours « IA Générative Multi-Modale et Agentique », Pr. Mohamed Youssfi, ENSE
 - [x] Étape 3 : fine-tuning QLoRA avec SFTTrainer et courbes d'apprentissage (notebook 03)
 - [x] Étape 4 : évaluation après fine-tuning, comparaison, rechargement de l'adaptateur (notebook 04)
 - [x] Étape 5 : tests sur de nouvelles factures et analyse des erreurs (notebook 05)
-- [ ] Étape 6 : compte rendu (fine-tuning, LoRA, QLoRA, quantification, distillation, IA agentique) et README final
+- [x] Étape 6 : compte rendu (fine-tuning, LoRA, QLoRA, quantification, distillation, IA agentique) et README final
 
 ## Structure
 
@@ -55,7 +69,7 @@ Dans VS Code, ouvrir un notebook et choisir le kernel `.venv`.
 
 ## Choix technique : QLoRA
 
-Le GPU utilisé (RTX 3060 Laptop) a 6 Go de VRAM. Les poids du modèle en 16 bits occupent environ 7 Go, donc ils ne tiennent pas. Le modèle de langage est donc chargé en 4 bits (NF4), la partie vision reste en 16 bits, et seuls les adaptateurs LoRA seront entraînés. Une fois chargé, le modèle occupe 2,25 Go.
+Le GPU utilisé (RTX 3060 Laptop) a 6 Go de VRAM. Les poids du modèle en 16 bits occupent environ 7 Go, donc ils ne tiennent pas. Le modèle de langage est donc chargé en 4 bits (NF4), la partie vision reste en 16 bits, et seuls les adaptateurs LoRA sont entraînés. Une fois chargé, le modèle occupe 2,25 Go.
 
 ## Résultats avant fine-tuning
 
@@ -132,3 +146,16 @@ La seule erreur restante est un chiffre oublié : `138.5` au lieu de `1138.5`. U
 - **Contrôle des calculs** : il signale 6 des 8 factures fausses, sans fausse alerte.
 - **Résolution doublée sans réentraîner** : pas de gain global.
 - **Piste prioritaire** : entraîner avec des mises en page plus variées et des images dégradées.
+
+## Réutiliser le modèle fine-tuné
+
+L'adaptateur est versionné dans `resultats/adaptateur`. Le modèle de base (7,5 Go) est téléchargé automatiquement au premier lancement.
+
+```python
+from tp7_multimodal.donnees import RESULTATS
+from tp7_multimodal.modele import charger_modele_fine_tune, charger_processeur, predire
+
+processeur = charger_processeur(RESULTATS / "adaptateur")
+modele = charger_modele_fine_tune(RESULTATS / "adaptateur")
+print(predire(modele, processeur, "ma_facture.jpg"))
+```
