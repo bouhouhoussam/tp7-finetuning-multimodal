@@ -9,7 +9,7 @@ Cours « IA Générative Multi-Modale et Agentique », Pr. Mohamed Youssfi, ENSE
 - [x] Étape 1 : environnement, GPU, exploration et préparation du dataset (notebook 01)
 - [x] Étape 2 : métriques et évaluation du modèle de base (notebook 02)
 - [x] Étape 3 : fine-tuning QLoRA avec SFTTrainer et courbes d'apprentissage (notebook 03)
-- [ ] Étape 4 : évaluation après fine-tuning, comparaison, rechargement de l'adaptateur (notebook 04)
+- [x] Étape 4 : évaluation après fine-tuning, comparaison, rechargement de l'adaptateur (notebook 04)
 - [ ] Étape 5 : tests sur de nouvelles factures et analyse des erreurs (notebook 05)
 - [ ] Étape 6 : compte rendu (fine-tuning, LoRA, QLoRA, quantification, distillation, IA agentique) et README final
 
@@ -91,3 +91,22 @@ La validation loss passe de 0,0706 à 0,0020. Le meilleur checkpoint est le dern
 ![Courbes d'apprentissage](docs/courbes_loss.png)
 
 ![Training loss, validation loss, learning rate et gradient norm](docs/historique.png)
+
+## Résultats : avant et après fine-tuning
+
+Mêmes 30 factures de test, même prompt, mêmes métriques (notebook 04).
+
+| Métrique | Avant (%) | Après (%) | Gain (points) |
+|---|---|---|---|
+| JSON strict | 0,00 | 100,00 | +100,00 |
+| Champs exacts | 98,63 | 99,92 | +1,30 |
+| Facture exacte | 66,67 | 96,67 | +30,00 |
+| Numéro exact | 100,00 | 100,00 | 0,00 |
+| TTC exact | 100,00 | 100,00 | 0,00 |
+| Lignes exactes | 73,33 | 96,67 | +23,33 |
+
+Si l'on exige le format demandé à la lettre (dates, nombres), les factures exactes passent de 0 à 29 sur 30.
+
+![Comparaison avant et après](docs/comparaison.png)
+
+La seule erreur restante est un chiffre oublié : `138.5` au lieu de `1138.5`. Un contrôle « quantité × prix unitaire = montant » la détecterait.

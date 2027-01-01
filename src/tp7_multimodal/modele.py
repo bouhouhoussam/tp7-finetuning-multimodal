@@ -42,6 +42,13 @@ def charger_modele():
     )
 
 
+def charger_modele_fine_tune(adaptateur):
+    """Recharge le modèle de base en 4 bits, puis pose l'adaptateur LoRA enregistré par-dessus."""
+    from peft import PeftModel
+
+    return PeftModel.from_pretrained(charger_modele(), str(adaptateur)).eval()
+
+
 @torch.inference_mode()
 def predire_lot(modele, processeur, chemins):
     """Renvoie les textes bruts générés pour plusieurs images traitées ensemble (plus rapide)."""
